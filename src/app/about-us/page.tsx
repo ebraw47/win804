@@ -133,7 +133,6 @@ export default function AboutPage() {
                 "name": "Pakistan"
               },
               "sameAs": [
-                "https://www.facebook.com/share/1BzcSyaXZo/?mibextid=wwXIfr",
                 "https://twitter.com/win804game"
               ],
               "founder": {

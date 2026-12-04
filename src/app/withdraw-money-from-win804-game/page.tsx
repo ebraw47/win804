@@ -96,32 +96,59 @@ export default function WithdrawMoneyPage() {
 
             <ol className="space-y-8 list-none">
               <li className="bg-secondary rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow duration-300">
-                <div className="flex items-start">
-                  <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">1</div>
-                  <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-white mb-3">Log In and Open Wallet</h3>
-                    <p className="text-gray-300 leading-relaxed">Launch Win804 Game with your registered number and password or OTP. From Home or Profile, open Wallet to view your withdrawable balance and linked payout methods.</p>
+                <div className="flex flex-col gap-6 md:flex-row md:items-start">
+                  <div className="flex flex-1 items-start">
+                    <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">1</div>
+                    <div className="flex-1">
+                      <h3 className="text-2xl font-bold text-white mb-3">Log In and Open Wallet</h3>
+                      <p className="text-gray-300 leading-relaxed">Launch Win804 Game with your registered number and password or OTP. From Home or Profile, open Wallet to view your withdrawable balance and linked payout methods.</p>
+                    </div>
                   </div>
+                  <PhoneScreenshot
+                    src="/win804-game-login.webp"
+                    alt="Win804 Game login screen before opening the withdrawal wallet"
+                    title="Win804 Game login screen"
+                    width={964}
+                    height={1518}
+                  />
                 </div>
               </li>
 
               <li className="bg-secondary rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow duration-300">
-                <div className="flex items-start">
-                  <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">2</div>
-                  <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-white mb-3">Tap Withdraw</h3>
-                    <p className="text-gray-300 leading-relaxed">Choose Withdraw to start a cash-out request. The screen shows minimum and maximum limits, available channels and any profile checks still pending.</p>
+                <div className="flex flex-col gap-6 md:flex-row md:items-start">
+                  <div className="flex flex-1 items-start">
+                    <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">2</div>
+                    <div className="flex-1">
+                      <h3 className="text-2xl font-bold text-white mb-3">Tap Withdraw</h3>
+                      <p className="text-gray-300 leading-relaxed">Choose Withdraw to start a cash-out request. The screen shows minimum and maximum limits, available channels and any profile checks still pending.</p>
+                    </div>
                   </div>
+                  <PhoneScreenshot
+                    src="/win804-game-withdrawal.webp"
+                    alt="Win804 Game withdrawal screen with JazzCash and EasyPaisa cash-out options"
+                    title="Win804 Game withdrawal screen"
+                    width={964}
+                    height={1518}
+                  />
                 </div>
               </li>
 
               <li className="bg-secondary rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow duration-300">
-                <div className="flex items-start">
-                  <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">3</div>
-                  <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-white mb-3">Bind JazzCash, EasyPaisa or Bank</h3>
-                    <p className="text-gray-300 leading-relaxed">If no payout method is saved, bind JazzCash or EasyPaisa first. Bank card users can link an account under Wallet → Withdrawal → Bank Card with account number, name and email on file.</p>
+                <div className="flex flex-col gap-6 md:flex-row md:items-start">
+                  <div className="flex flex-1 items-start">
+                    <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">3</div>
+                    <div className="flex-1">
+                      <h3 className="text-2xl font-bold text-white mb-3">Bind JazzCash, EasyPaisa or Bank</h3>
+                      <p className="text-gray-300 leading-relaxed">If no payout method is saved, bind JazzCash or EasyPaisa first. Bank card users can link an account under Wallet → Withdrawal → Bank Card with account number, name and email on file.</p>
+                    </div>
                   </div>
+                  <PhoneScreenshot
+                    src="/win804-game-receiving-account.webp"
+                    alt="Win804 Game receiving account binding screen for JazzCash and EasyPaisa"
+                    title="Win804 Game receiving account screen"
+                    width={964}
+                    height={1518}
+                  />
                 </div>
               </li>
 

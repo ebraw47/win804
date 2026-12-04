@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useTransition } from 'react';
+import { createPortal } from 'react-dom';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
@@ -175,13 +176,9 @@ export default function MobileNavigation() {
     );
   }
 
-  return (
-    <div className="md:hidden">
-      <MenuButton onClick={toggleMenu} isOpen={isOpen} />
-
-      {isOpen && (
-        <div className="fixed inset-0 z-50 flex flex-col bg-[#08301C]">
-          {/* Header */}
+  const menuOverlay = isOpen
+    ? createPortal(
+        <div className="fixed inset-0 z-[100] flex flex-col bg-[#08301C] md:hidden">
           <div className="flex justify-between items-center px-5 py-4 border-b border-[#FFD54A]/20">
             <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
               <Image
@@ -212,7 +209,6 @@ export default function MobileNavigation() {
             </button>
           </div>
 
-          {/* Nav sections */}
           <div className="relative flex-1 overflow-y-auto">
             <div className="absolute right-0 top-0 bottom-0 w-1 bg-[#FFD54A]" aria-hidden="true" />
 
@@ -226,27 +222,29 @@ export default function MobileNavigation() {
                     {section.items.map((item) => {
                       const active = isActive(item.href);
                       return (
-                      <li key={item.href}>
-                        <Link
-                          href={item.href}
-                          onClick={closeMenu}
-                          className={`flex items-center gap-4 px-1 py-3.5 transition-colors group ${
-                            active
-                              ? 'text-accent'
-                              : 'text-white hover:text-accent'
-                          }`}
-                        >
-                          <span className={`transition-colors flex-shrink-0 ${
-                            active
-                              ? 'text-accent'
-                              : 'text-gray-400 group-hover:text-accent'
-                          }`}>
-                            {item.icon}
-                          </span>
-                          <span className="flex-1 text-[15px] font-medium">{item.label}</span>
-                          <ChevronRight />
-                        </Link>
-                      </li>
+                        <li key={item.href}>
+                          <Link
+                            href={item.href}
+                            onClick={closeMenu}
+                            className={`flex items-center gap-4 px-1 py-3.5 transition-colors group ${
+                              active
+                                ? 'text-accent'
+                                : 'text-white hover:text-accent'
+                            }`}
+                          >
+                            <span
+                              className={`transition-colors flex-shrink-0 ${
+                                active
+                                  ? 'text-accent'
+                                  : 'text-gray-400 group-hover:text-accent'
+                              }`}
+                            >
+                              {item.icon}
+                            </span>
+                            <span className="flex-1 text-[15px] font-medium">{item.label}</span>
+                            <ChevronRight />
+                          </Link>
+                        </li>
                       );
                     })}
                   </ul>
@@ -255,7 +253,6 @@ export default function MobileNavigation() {
             </nav>
           </div>
 
-          {/* Footer CTA */}
           <div className="px-5 pt-4 pb-8 border-t border-[#FFD54A]/20 flex flex-col items-center">
             <a
               href={DOWNLOAD_URL}
@@ -276,8 +273,15 @@ export default function MobileNavigation() {
               ~48MB · Android 6.0+ · V4.12 (2026 Update)
             </p>
           </div>
-        </div>
-      )}
+        </div>,
+        document.body,
+      )
+    : null;
+
+  return (
+    <div className="md:hidden">
+      <MenuButton onClick={toggleMenu} isOpen={isOpen} />
+      {menuOverlay}
     </div>
   );
 }

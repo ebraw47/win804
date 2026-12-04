@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
 import type { Metadata } from "next";
+import PhoneScreenshot from "@/components/PhoneScreenshot";
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 import {
   APK_DETAILS,
@@ -780,26 +781,40 @@ export default function Home() {
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
             Create an Account and Login on Win804 Game
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
             <div className="bg-[#124F30] p-6 rounded-lg">
               <h3 className="text-xl font-semibold mb-4 text-[#FFD54A]">
                 Registration Steps
               </h3>
-              <ol className="list-decimal pl-5 space-y-2 text-gray-300">
+              <ol className="list-decimal pl-5 space-y-2 text-gray-300 mb-8">
                 {REGISTER_STEPS.map((step) => (
                   <li key={step}>{step}</li>
                 ))}
               </ol>
+              <PhoneScreenshot
+                src="/win804-game-register.webp"
+                alt="Win804 Game registration screen for Pakistani mobile numbers"
+                title="Win804 Game registration screen"
+                width={964}
+                height={1518}
+              />
             </div>
             <div className="bg-[#124F30] p-6 rounded-lg">
               <h3 className="text-xl font-semibold mb-4 text-[#FFD54A]">
                 Login Steps
               </h3>
-              <ol className="list-decimal pl-5 space-y-2 text-gray-300">
+              <ol className="list-decimal pl-5 space-y-2 text-gray-300 mb-8">
                 {LOGIN_STEPS.map((step) => (
                   <li key={step}>{step}</li>
                 ))}
               </ol>
+              <PhoneScreenshot
+                src="/win804-game-login.webp"
+                alt="Win804 Game login screen for returning Pakistani players"
+                title="Win804 Game login screen"
+                width={964}
+                height={1518}
+              />
             </div>
           </div>
           <p className="text-gray-300 mt-6">
@@ -836,46 +851,64 @@ export default function Home() {
             </div>
           </div>
 
-          <div>
-            <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-              How to Add Money to Your Win804 Game Wallet
-            </h2>
-            <ol className="list-decimal pl-5 space-y-2 text-gray-300 mb-4">
-              {DEPOSIT_STEPS.map((step) => (
-                <li key={step}>{step}</li>
-              ))}
-            </ol>
-            <p className="text-gray-300">
-              Full deposit screenshots and troubleshooting live on the{" "}
-              <Link
-                href="/deposit-money-in-win804-game"
-                className="text-accent hover:underline"
-              >
-                deposit money guide
-              </Link>
-              .
-            </p>
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
+            <div>
+              <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
+                How to Add Money to Your Win804 Game Wallet
+              </h2>
+              <ol className="list-decimal pl-5 space-y-2 text-gray-300 mb-4">
+                {DEPOSIT_STEPS.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+              <p className="text-gray-300">
+                Full deposit screenshots and troubleshooting live on the{" "}
+                <Link
+                  href="/deposit-money-in-win804-game"
+                  className="text-accent hover:underline"
+                >
+                  deposit money guide
+                </Link>
+                .
+              </p>
+            </div>
+            <PhoneScreenshot
+              src="/win804-game-online-deposit.webp"
+              alt="Win804 Game online deposit screen for JazzCash and EasyPaisa"
+              title="Win804 Game deposit screen"
+              width={964}
+              height={1518}
+            />
           </div>
 
-          <div>
-            <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-              How to Withdraw Winnings from Win804 Game
-            </h2>
-            <ol className="list-decimal pl-5 space-y-2 text-gray-300 mb-4">
-              {WITHDRAW_STEPS.map((step) => (
-                <li key={step}>{step}</li>
-              ))}
-            </ol>
-            <p className="text-gray-300">
-              See limits, binding tips and cash-out checks on the{" "}
-              <Link
-                href="/withdraw-money-from-win804-game"
-                className="text-accent hover:underline"
-              >
-                withdrawal guide
-              </Link>
-              .
-            </p>
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
+            <div>
+              <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
+                How to Withdraw Winnings from Win804 Game
+              </h2>
+              <ol className="list-decimal pl-5 space-y-2 text-gray-300 mb-4">
+                {WITHDRAW_STEPS.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+              <p className="text-gray-300">
+                See limits, binding tips and cash-out checks on the{" "}
+                <Link
+                  href="/withdraw-money-from-win804-game"
+                  className="text-accent hover:underline"
+                >
+                  withdrawal guide
+                </Link>
+                .
+              </p>
+            </div>
+            <PhoneScreenshot
+              src="/win804-game-withdrawal.webp"
+              alt="Win804 Game withdrawal screen for JazzCash and EasyPaisa cash-outs"
+              title="Win804 Game withdrawal screen"
+              width={964}
+              height={1518}
+            />
           </div>
         </div>
       </section>

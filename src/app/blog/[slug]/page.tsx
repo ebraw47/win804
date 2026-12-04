@@ -36,6 +36,41 @@ const BLOG_IMAGES = {
     width: 964,
     height: 1518,
   },
+  "win804-game-real-or-fake-payout-proof": {
+    src: "/win804-game-first-deposit-reward.webp",
+    alt: "Win804 Game first deposit reward screen used when checking bonus unlock rules",
+    title: "Win804 Game first deposit reward screen",
+    width: 964,
+    height: 1518,
+  },
+  "win804-game-why-withdrawals-fail-delayed": {
+    src: "/win804-game-withdrawal.webp",
+    alt: "Win804 Game withdrawal screen for pending JazzCash and EasyPaisa cash-outs",
+    title: "Win804 Game withdrawal screen",
+    width: 964,
+    height: 1518,
+  },
+  "win804-game-fake-links-cloned-apks": {
+    src: "/win804-game-platform-notice.webp",
+    alt: "Win804 Game platform notice used when verifying official alerts and updates",
+    title: "Win804 Game platform notice screen",
+    width: 964,
+    height: 1518,
+  },
+  "win804-game-teen-patti-dragon-tiger-aviator-ludo-beginner-guide": {
+    src: "/win804-game-lucky-wheel.webp",
+    alt: "Win804 Game lobby promotions screen near popular card and bonus rooms",
+    title: "Win804 Game lobby promotions screen",
+    width: 964,
+    height: 1518,
+  },
+  "win804-game-legal-status-responsible-play-pakistan": {
+    src: "/win804-game-receiving-account.webp",
+    alt: "Win804 Game receiving account screen used when reviewing wallet safety habits",
+    title: "Win804 Game receiving account screen",
+    width: 964,
+    height: 1518,
+  },
   "is-win804-game-safe-pakistan": {
     src: "/win804-game-platform-notice.webp",
     alt: "Win804 Game platform notice screen used when checking alerts and account safety",
@@ -216,7 +251,18 @@ export default async function BlogPostPage({ params }: Props) {
             </h1>
             <p className="mb-5 text-lg leading-8 text-gray-300">{post.summary}</p>
             <div className="flex flex-wrap gap-3 text-sm text-gray-400">
-              <time dateTime={post.published}>Published July 19, 2026</time>
+              <time dateTime={post.published}>
+                Published{" "}
+                {new Date(`${post.published}T12:00:00Z`).toLocaleDateString(
+                  "en-PK",
+                  {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                    timeZone: "Asia/Karachi",
+                  },
+                )}
+              </time>
               <span aria-hidden="true">•</span>
               <span>{post.readTime}</span>
               <span aria-hidden="true">•</span>
@@ -262,6 +308,16 @@ export default async function BlogPostPage({ params }: Props) {
                       <li key={bullet}>{bullet}</li>
                     ))}
                   </ul>
+                )}
+                {section.image && (
+                  <PhoneScreenshot
+                    src={section.image.src}
+                    alt={section.image.alt}
+                    title={section.image.title}
+                    width={section.image.width ?? 964}
+                    height={section.image.height ?? 1518}
+                    className="mt-8"
+                  />
                 )}
               </section>
             ))}

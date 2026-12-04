@@ -96,22 +96,41 @@ export default function DepositMoneyPage() {
 
             <ol className="space-y-8 list-none">
               <li className="bg-secondary rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow duration-300">
-                <div className="flex items-start">
-                  <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">1</div>
-                  <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-white mb-3">Sign In on a Stable Connection</h3>
-                    <p className="text-gray-300 leading-relaxed">Open Win804 Game on Android and log in with the mobile number tied to your account. A steady 4G or Wi-Fi link reduces failed payment screens during checkout.</p>
+                <div className="flex flex-col gap-6 md:flex-row md:items-start">
+                  <div className="flex flex-1 items-start">
+                    <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">1</div>
+                    <div className="flex-1">
+                      <h3 className="text-2xl font-bold text-white mb-3">Sign In on a Stable Connection</h3>
+                      <p className="text-gray-300 leading-relaxed">Open Win804 Game on Android and log in with the mobile number tied to your account. A steady 4G or Wi-Fi link reduces failed payment screens during checkout.</p>
+                    </div>
                   </div>
+                  <PhoneScreenshot
+                    src="/win804-game-login.webp"
+                    alt="Win804 Game login screen before opening the deposit wallet"
+                    title="Win804 Game login screen"
+                    width={964}
+                    height={1518}
+                    className="md:mt-0"
+                  />
                 </div>
               </li>
 
               <li className="bg-secondary rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow duration-300">
-                <div className="flex items-start">
-                  <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">2</div>
-                  <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-white mb-3">Open Wallet or Deposit</h3>
-                    <p className="text-gray-300 leading-relaxed">From Home or Profile, tap Wallet or Deposit. The screen lists preset PKR amounts, bonus badges and the payment channels available for your account region.</p>
+                <div className="flex flex-col gap-6 md:flex-row md:items-start">
+                  <div className="flex flex-1 items-start">
+                    <div className="flex-shrink-0 w-12 h-12 bg-[#124F30] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">2</div>
+                    <div className="flex-1">
+                      <h3 className="text-2xl font-bold text-white mb-3">Open Wallet or Deposit</h3>
+                      <p className="text-gray-300 leading-relaxed">From Home or Profile, tap Wallet or Deposit. The screen lists preset PKR amounts, bonus badges and the payment channels available for your account region.</p>
+                    </div>
                   </div>
+                  <PhoneScreenshot
+                    src="/win804-game-online-deposit.webp"
+                    alt="Win804 Game online deposit screen with JazzCash and EasyPaisa options"
+                    title="Win804 Game deposit screen"
+                    width={964}
+                    height={1518}
+                  />
                 </div>
               </li>
 

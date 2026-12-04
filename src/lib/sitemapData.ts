@@ -179,6 +179,41 @@ const blogImages: Record<string, SitemapImage[]> = {
       caption: "Win804 Game deposit screen for JazzCash and EasyPaisa wallets",
     },
   ],
+  "win804-game-real-or-fake-payout-proof": [
+    {
+      path: "/win804-game-first-deposit-reward.webp",
+      title: "Win804 Game real or fake payout checks",
+      caption: "Win804 Game first-deposit reward screen used when reviewing bonus unlock and wagering",
+    },
+  ],
+  "win804-game-why-withdrawals-fail-delayed": [
+    {
+      path: "/win804-game-withdrawal.webp",
+      title: "Win804 Game withdrawal delay guide",
+      caption: "Win804 Game withdrawal screen for JazzCash and EasyPaisa pending cash-outs",
+    },
+  ],
+  "win804-game-fake-links-cloned-apks": [
+    {
+      path: "/win804-game-platform-notice.webp",
+      title: "Win804 Game fake link and cloned APK warnings",
+      caption: "Win804 Game platform notice used when verifying official updates and alerts",
+    },
+  ],
+  "win804-game-teen-patti-dragon-tiger-aviator-ludo-beginner-guide": [
+    {
+      path: "/win804-game-lucky-wheel.webp",
+      title: "Win804 Game beginner card and crash guide",
+      caption: "Win804 Game promotions screen near popular beginner game rooms",
+    },
+  ],
+  "win804-game-legal-status-responsible-play-pakistan": [
+    {
+      path: "/win804-game-receiving-account.webp",
+      title: "Win804 Game legal status and responsible play",
+      caption: "Win804 Game receiving account screen used with responsible wallet habits",
+    },
+  ],
   "is-win804-game-safe-pakistan": [
     {
       path: "/win804-game-platform-notice.webp",

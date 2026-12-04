@@ -211,7 +211,6 @@ export default function RootLayout({
               "logo": "https://win804-game.com.pk/win804-game-header-logo.webp",
               "description": "Win804 Game is a Pakistan-focused real cash gaming app with slots, cards, fishing and live-style rooms, JazzCash and EasyPaisa support, and promo tools for Android players.",
               "sameAs": [
-                "https://www.facebook.com/share/1BzcSyaXZo/?mibextid=wwXIfr",
                 "https://twitter.com/win804game"
               ]
             })
