@@ -1,151 +1,167 @@
-import type { Metadata } from 'next';
-import Link from 'next/link';
+import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: 'Disclaimer - Win804 Game | Legal Information',
-  description: 'Read the disclaimer for Win804 Game. Important legal information about the use of this blog and third-party platforms.',
-  keywords: ['Win804 Game disclaimer', 'legal disclaimer', 'terms', 'conditions', 'gambling disclaimer'],
-  openGraph: {
-    title: 'Disclaimer - Win804 Game',
-    description: 'Legal disclaimer and important information about Win804 Game.',
-    url: 'https://win804-game.com.pk/disclaimer',
-    siteName: 'Win804 Game',
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary',
-    title: 'Disclaimer - Win804 Game',
-    description: 'Legal disclaimer and important information about Win804 Game.',
-  },
+  title: "Win804 Game Disclaimer: Guide Limits and Player Risk",
+  description:
+    "Read the Win804 Game disclaimer for win804-game.com.pk. This independent guide does not operate the app, guarantee payouts, or replace local legal advice.",
   alternates: {
-    canonical: 'https://win804-game.com.pk/disclaimer',
+    canonical: "https://win804-game.com.pk/disclaimer",
   },
   robots: {
     index: true,
     follow: true,
-  }
+  },
+  openGraph: {
+    title: "Win804 Game Disclaimer",
+    description:
+      "Independent-guide disclaimer covering Win804 Game information, real-money risk, trademarks and user responsibility.",
+    url: "https://win804-game.com.pk/disclaimer",
+    siteName: "Win804 Game",
+    type: "website",
+  },
 };
 
 export default function Disclaimer() {
   return (
     <div className="min-h-screen bg-primary py-12 px-4">
       <div className="container mx-auto">
-        <div className="max-w-4xl mx-auto">
-          {/* Hero Section */}
-          <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Disclaimer</h1>
-            <p className="text-lg text-gray-400">Please read this disclaimer carefully before using our website</p>
+        <div className="mx-auto max-w-4xl">
+          <div className="mb-12 text-center">
+            <h1 className="mb-4 text-4xl font-bold text-white md:text-5xl">
+              Win804 Game Disclaimer
+            </h1>
+            <p className="text-lg text-gray-400">
+              Last updated: 25 December 2026
+            </p>
           </div>
-          
-          {/* Main Content */}
-          <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12">
-            <div className="prose prose-lg max-w-none">
-              {/* Warning Banner */}
-              <div className="bg-[#124F30] border-l-4 border-accent p-6 mb-8 rounded-r-lg">
-                <div className="flex items-start">
-                  <svg className="w-6 h-6 text-accent mr-3 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
-                    <path fillRule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clipRule="evenodd"></path>
-                  </svg>
-                  <div>
-                    <h3 className="text-xl font-bold text-accent mb-2">Important Notice</h3>
-                    <p className="text-accent mb-0">
-                      Please read this disclaimer carefully. By using this website, you agree to the terms outlined below.
-                    </p>
-                  </div>
-                </div>
-              </div>
 
-              {/* Main Disclaimer Content */}
-              <div className="space-y-6 text-gray-300">
-                <p className="text-lg leading-relaxed">
-                  The information provided on this blog (<a href="https://win804-game.com.pk" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">win804-game.com.pk</a>) about <Link href="/" className="text-accent hover:underline font-semibold">Win804 Game</Link> is for <strong>general informational and entertainment purposes only</strong>. We do not host, promote, or encourage any form of gambling or betting activities.
+          <div className="rounded-2xl bg-secondary p-8 shadow-xl md:p-12">
+            <div className="mb-8 rounded-r-lg border-l-4 border-accent bg-[#124F30] p-6">
+              <h2 className="mb-3 text-xl font-bold text-accent">
+                Independent guide, not the app operator
+              </h2>
+              <p className="text-gray-300">
+                win804-game.com.pk publishes how-to articles about Win804 Game
+                for Pakistani readers. The site does not run game servers, hold
+                player balances, approve withdrawals, or provide official
+                customer support for the Android app.
+              </p>
+            </div>
+
+            <div className="space-y-6 text-gray-300">
+              <p className="text-lg leading-relaxed">
+                Guides on download, registration, login, JazzCash, EasyPaisa,
+                bonuses and withdrawals are general information. Screens, limits
+                and promo rules inside the live app can change without notice.
+                Always confirm the current screen before you send money.
+              </p>
+
+              <div className="rounded-xl bg-[#124F30] p-6">
+                <h2 className="mb-4 text-2xl font-bold text-white">
+                  Real-money risk
+                </h2>
+                <p className="mb-4">
+                  Win804 Game includes real-money features. A session can reduce
+                  your balance. Nothing on this website is a salary, investment
+                  plan, or promise of profit. Use only money you can afford to
+                  lose, and stop if play is harming your finances or wellbeing.
                 </p>
-
-                <div className="bg-[#124F30] rounded-xl p-6 border border-accent">
-                  <h2 className="text-2xl font-bold mb-4 text-white">⚠️ Important Warnings</h2>
-                  <ul className="space-y-3 text-gray-300">
-                    <li className="flex items-start">
-                      <span className="text-accent mr-2 font-bold">•</span>
-                      <span>Win804 Game is a card game that may involve <strong>real money</strong> when played on certain platforms.</span>
-                    </li>
-                    <li className="flex items-start">
-                      <span className="text-accent mr-2 font-bold">•</span>
-                      <span>Users are advised to be aware of their <strong>local laws and regulations</strong> related to online gaming and gambling before engaging with any app or website mentioned.</span>
-                    </li>
-              </ul>
-                </div>
-
-                <div className="bg-[#124F30] rounded-xl p-6 border border-red-200">
-                  <h2 className="text-2xl font-bold mb-4 text-red-400">🚫 No Liability</h2>
-                  <p className="text-gray-300 leading-relaxed mb-0">
-                    We are <strong>not responsible</strong> for any loss, risk, or legal issues resulting from the use of third-party platforms. All app names, logos, and trademarks belong to their respective owners, and we do not claim any affiliation or endorsement.
-                  </p>
-                </div>
-
-                <div className="bg-[#124F30] rounded-xl p-6 border border-blue-200">
-                  <h2 className="text-2xl font-bold mb-4 text-blue-400">📋 User Responsibility</h2>
-                  <p className="text-gray-300 leading-relaxed mb-0">
-                    By using this blog, you agree that any actions you take based on the content are <strong>strictly at your own risk</strong>. We encourage all users to:
-                  </p>
-                  <ul className="mt-4 space-y-2 text-gray-300">
-                    <li className="flex items-start">
-                      <span className="text-blue-600 mr-2">✓</span>
-                      <span>Verify local laws before engaging with any gaming platform</span>
-                    </li>
-                    <li className="flex items-start">
-                      <span className="text-blue-600 mr-2">✓</span>
-                      <span>Play responsibly and within your means</span>
-                    </li>
-                    <li className="flex items-start">
-                      <span className="text-blue-600 mr-2">✓</span>
-                      <span>Be aware of the risks involved in real money gaming</span>
-                </li>
-                    <li className="flex items-start">
-                      <span className="text-blue-600 mr-2">✓</span>
-                      <span>Seek professional help if you have gambling concerns</span>
-                </li>
-              </ul>
-                </div>
-
-                <div className="bg-[#124F30] rounded-xl p-6 border border-accent">
-                  <h2 className="text-2xl font-bold mb-4 text-white">™️ Trademarks & Affiliations</h2>
-                  <p className="text-gray-300 leading-relaxed mb-0">
-                    All app names, logos, and trademarks mentioned on this website belong to their respective owners. We do not claim any affiliation, endorsement, or partnership with any of the apps or platforms mentioned on this blog.
-                  </p>
-                </div>
-              </div>
-
-              {/* Contact Section */}
-              <div className="mt-12 p-6 bg-secondary rounded-xl border-2 border-accent">
-                <h2 className="text-2xl font-bold mb-4 text-white">Questions?</h2>
-                <p className="text-gray-300 mb-4">
-                  If you have any questions about this Disclaimer, please feel free to contact us.
+                <p>
+                  Read{" "}
+                  <Link
+                    href="/blog/win804-game-legal-status-responsible-play-pakistan"
+                    className="text-accent hover:underline"
+                  >
+                    Win804 Game legal status and responsible play in Pakistan
+                  </Link>{" "}
+                  and{" "}
+                  <Link
+                    href="/blog/is-win804-game-safe-pakistan"
+                    className="text-accent hover:underline"
+                  >
+                    Is Win804 Game safe in Pakistan?
+                  </Link>{" "}
+                  before you deposit.
                 </p>
-                <Link 
-                  href="/contact-us" 
-                  className="inline-block bg-accent hover:bg-accent/90 text-primary font-bold py-3 px-6 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
-                >
-                  Contact Us
-                </Link>
               </div>
+
+              <div className="rounded-xl bg-[#124F30] p-6">
+                <h2 className="mb-4 text-2xl font-bold text-white">
+                  No payout or availability guarantee
+                </h2>
+                <p>
+                  We do not guarantee that a bonus will unlock, that a deposit
+                  will credit instantly, or that a withdrawal will arrive in a
+                  stated time. Pending cash-outs can follow name mismatch,
+                  verification, wagering or maintenance. Troubleshooting notes
+                  are in{" "}
+                  <Link
+                    href="/blog/win804-game-why-withdrawals-fail-delayed"
+                    className="text-accent hover:underline"
+                  >
+                    why Win804 Game withdrawals fail or get delayed
+                  </Link>
+                  .
+                </p>
+              </div>
+
+              <div className="rounded-xl bg-[#124F30] p-6">
+                <h2 className="mb-4 text-2xl font-bold text-white">
+                  Third-party downloads and payments
+                </h2>
+                <p>
+                  APK buttons and wallet apps are operated by third parties. You
+                  are responsible for checking the file, the domain and the
+                  receiving details shown inside the official wallet flow. Never
+                  send JazzCash or EasyPaisa funds to a personal number shared
+                  in chat.
+                </p>
+              </div>
+
+              <div className="rounded-xl bg-[#124F30] p-6">
+                <h2 className="mb-4 text-2xl font-bold text-white">
+                  Trademarks and affiliation
+                </h2>
+                <p>
+                  Win804 Game names, logos and related marks belong to their
+                  owners. Mentioning them on this guide does not mean the
+                  website is the official operator, and it does not create a
+                  partnership with JazzCash, EasyPaisa or any other brand named
+                  in the articles.
+                </p>
+              </div>
+
+              <div className="rounded-xl bg-[#124F30] p-6">
+                <h2 className="mb-4 text-2xl font-bold text-white">
+                  No legal advice
+                </h2>
+                <p>
+                  Online real-money gaming rules in Pakistan can be complex and
+                  may change. This disclaimer is not legal advice. Check the
+                  rules that apply to you before using any real-money feature.
+                  Adults 18+ only.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 rounded-xl border-2 border-accent bg-secondary p-6">
+              <h2 className="mb-4 text-2xl font-bold text-white">Questions?</h2>
+              <p className="mb-4 text-gray-300">
+                For questions about this disclaimer or the guide website, use
+                the contact page. For wallet or account issues inside the app,
+                use Win804 Game Message Center after you log in.
+              </p>
+              <Link
+                href="/contact-us"
+                className="inline-block rounded-full bg-accent px-6 py-3 font-bold text-primary"
+              >
+                Contact the guide site
+              </Link>
             </div>
           </div>
         </div>
       </div>
-
-      {/* Structured Data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebPage",
-            "name": "Disclaimer - Win804 Game",
-            "description": "Legal disclaimer and important information about Win804 Game website.",
-            "url": "https://win804-game.com.pk/disclaimer"
-          })
-        }}
-      />
     </div>
   );
-} 
+}

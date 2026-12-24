@@ -492,6 +492,16 @@ footer {
   font-size: 0.7em;
 }
 
+.win804-landing__h1-intent {
+  display: block;
+  margin-top: 0.45rem;
+  color: #ffd54a;
+  font-size: clamp(0.92rem, 3.4vw, 1.12rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
 .win804-landing__tagline {
   margin: 0;
   color: #fff;
@@ -672,6 +682,11 @@ footer {
   .win804-landing__title .win804-wordmark__game {
     display: inline;
     font-size: inherit;
+  }
+
+  .win804-landing__h1-intent {
+    margin-top: 0.7rem;
+    font-size: clamp(1.15rem, 1.8vw, 1.45rem);
   }
 
   .win804-landing__tagline,

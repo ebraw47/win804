@@ -29,6 +29,16 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/win804-game-register" className="text-gray-300 hover:text-accent transition-colors">
+                  Register
+                </Link>
+              </li>
+              <li>
+                <Link href="/win804-game-login" className="text-gray-300 hover:text-accent transition-colors">
+                  Login
+                </Link>
+              </li>
+              <li>
                 <Link href="/win804-game-for-pc" className="text-gray-300 hover:text-accent transition-colors">
                   PC Version
                 </Link>
@@ -76,8 +86,23 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/blog/win804-game-why-withdrawals-fail-delayed" className="text-gray-300 hover:text-accent transition-colors">
+                  Withdrawal Delays
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/win804-game-fake-links-cloned-apks" className="text-gray-300 hover:text-accent transition-colors">
+                  Fake APK Alerts
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog/is-win804-game-safe-pakistan" className="text-gray-300 hover:text-accent transition-colors">
                   Safety Guide
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog" className="text-gray-300 hover:text-accent transition-colors">
+                  All Guides
                 </Link>
               </li>
               <li>
@@ -88,6 +113,11 @@ export default function Footer() {
               <li>
                 <Link href="/disclaimer" className="text-gray-300 hover:text-accent transition-colors">
                   Disclaimer
+                </Link>
+              </li>
+              <li>
+                <Link href="/sitemap" className="text-gray-300 hover:text-accent transition-colors">
+                  Sitemap
                 </Link>
               </li>
             </ul>

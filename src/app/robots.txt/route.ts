@@ -31,7 +31,9 @@ Disallow: /
 User-agent: Bytespider
 Disallow: /
 
+Sitemap: ${SITE_URL}/sitemap.xml
 Sitemap: ${SITE_URL}/sitemap-index.xml
+Sitemap: ${SITE_URL}/index.xml
 `;
 
   return new NextResponse(robots, {

@@ -179,7 +179,7 @@ export default function DownloadPage() {
                 </tr>
                 <tr className="bg-[#124F30]/50">
                   <td className="py-4 px-6 text-left font-medium text-white">Update</td>
-                  <td className="py-4 px-6 text-left text-white">July 2026</td>
+                  <td className="py-4 px-6 text-left text-white">December 2026</td>
                 </tr>
                 <tr className="bg-[#0B3D24]/50">
                   <td className="py-4 px-6 text-left font-medium text-white">Price</td>
@@ -288,9 +288,97 @@ export default function DownloadPage() {
         </div>
       </section>
 
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-[#FFD54A]">
+            Android requirements for the Win804 Game APK
+          </h2>
+          <ul className="list-disc pl-6 space-y-2 text-gray-300">
+            <li>Android 6.0 or newer, with about 100MB free after install and cache</li>
+            <li>Stable 4G, 5G or Wi-Fi for the first lobby load</li>
+            <li>Permission to install from the browser you used for the download</li>
+            <li>Enough battery to finish the install without the phone sleeping mid-way</li>
+          </ul>
+          <p className="text-gray-300 mt-6">
+            Prefer a bigger screen later? Use the same official file with the{" "}
+            <Link href="/win804-game-for-pc" className="text-accent hover:underline">
+              Win804 Game PC emulator guide
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-[#FFD54A] text-center">
+          If the Win804 Game APK will not install
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="bg-[#124F30] rounded-lg p-6">
+            <h3 className="text-xl font-bold text-[#FFD54A] mb-3">Install blocked</h3>
+            <p className="text-gray-300">
+              Open the browser settings Android names for unknown apps, allow that
+              browser once, then retry. Remove the permission after Win804 Game
+              opens.
+            </p>
+          </div>
+          <div className="bg-[#124F30] rounded-lg p-6">
+            <h3 className="text-xl font-bold text-[#FFD54A] mb-3">Parse or package error</h3>
+            <p className="text-gray-300">
+              Delete the partial file, download again from this page, and avoid
+              renamed copies from chat groups. A truncated APK often fails with a
+              parse error.
+            </p>
+          </div>
+          <div className="bg-[#124F30] rounded-lg p-6">
+            <h3 className="text-xl font-bold text-[#FFD54A] mb-3">App not opening</h3>
+            <p className="text-gray-300">
+              Restart the phone, confirm Android version, and reinstall the
+              current V4.12 file. Old leftover packages with similar names can
+              conflict.
+            </p>
+          </div>
+          <div className="bg-[#124F30] rounded-lg p-6">
+            <h3 className="text-xl font-bold text-[#FFD54A] mb-3">Storage warning</h3>
+            <p className="text-gray-300">
+              Clear unused downloads and cache first. Win804 Game needs free
+              space for the APK, install and later lobby assets.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-[#FFD54A]">
+            After you install Win804 Game
+          </h2>
+          <p className="text-gray-300 leading-relaxed mb-4">
+            Create the account on the{" "}
+            <Link href="/win804-game-register" className="text-accent hover:underline">
+              Win804 Game register page
+            </Link>
+            , confirm you can return through the{" "}
+            <Link href="/win804-game-login" className="text-accent hover:underline">
+              login page
+            </Link>
+            , then fund the wallet only when you are ready. Keep clone checks
+            from{" "}
+            <Link href="/blog/win804-game-fake-links-cloned-apks" className="text-accent hover:underline">
+              fake Win804 Game links and cloned APKs
+            </Link>
+            .
+          </p>
+          <p className="text-gray-300 leading-relaxed">
+            This download page is the install walkthrough. The homepage covers
+            the full Win804 Game lobby, bonuses and safety overview.
+          </p>
+        </div>
+      </section>
+
       <section className="pt-6 pb-8 px-4 md:px-8 max-w-7xl mx-auto text-center">
-        <Link href="/" className="text-[#FF2D2D] hover:text-[#FF2D2D] font-medium transition-colors">
-          ← Back to Home
+        <Link href="/" className="text-accent hover:underline font-medium transition-colors">
+          ← Back to Win804 Game home
         </Link>
       </section>
     </article>

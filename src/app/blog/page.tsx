@@ -70,10 +70,10 @@ export default function BlogPage() {
           Win804 Game Blog
         </h1>
         <p className="max-w-3xl text-lg leading-8 text-gray-300">
-          Four focused guides answer the questions Pakistani users search most:
-          account setup, lucky-wheel and VIP bonuses, JazzCash & EasyPaisa wallets,
-          and safety. Every article was written specifically for Win804 Game from
-          current search intent and competitor content gaps.
+          These Win804 Game guides cover account setup, bonuses, JazzCash and
+          EasyPaisa wallets, withdrawals, clone APKs, beginner game rules, legal
+          awareness and safety for Pakistani readers. Each article answers one
+          search intent with original steps instead of repeating the homepage.
         </p>
       </header>
 
@@ -102,7 +102,17 @@ export default function BlogPage() {
             </h2>
             <p className="mb-5 leading-7 text-gray-300">{post.summary}</p>
             <div className="mb-5 flex flex-wrap gap-2 text-sm text-gray-400">
-              <time dateTime={post.published}>July 19, 2026</time>
+              <time dateTime={post.published}>
+                {new Date(`${post.published}T12:00:00Z`).toLocaleDateString(
+                  "en-PK",
+                  {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                    timeZone: "Asia/Karachi",
+                  },
+                )}
+              </time>
               <span aria-hidden="true">•</span>
               <span>{post.readTime}</span>
             </div>

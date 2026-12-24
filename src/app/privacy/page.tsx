@@ -1,19 +1,24 @@
-import { Metadata } from 'next';
-import Link from 'next/link';
+import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy - Win804 Game | Your Privacy Matters',
-  description: 'Read our privacy policy to understand how Win804 Game collects, uses, and protects your personal information. We are committed to your data security.',
-  keywords: ['Win804 Game privacy policy', 'privacy', 'data protection', 'user privacy', 'data security'],
-  openGraph: {
-    title: 'Privacy Policy - Win804 Game',
-    description: 'Learn how Win804 Game protects your personal information and data.',
-    url: 'https://win804-game.com.pk/privacy',
-    siteName: 'Win804 Game',
-    type: 'website',
-  },
+  title: "Win804 Game Privacy Policy for win804-game.com.pk",
+  description:
+    "How win804-game.com.pk handles contact-form details, cookies, analytics and outbound download links. This guide site does not process Win804 Game wallet payments.",
   alternates: {
-    canonical: 'https://win804-game.com.pk/privacy',
+    canonical: "https://win804-game.com.pk/privacy",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "Win804 Game Privacy Policy",
+    description:
+      "Privacy practices for the Win804 Game guide website, including contact messages, cookies and third-party download links.",
+    url: "https://win804-game.com.pk/privacy",
+    siteName: "Win804 Game",
+    type: "website",
   },
 };
 
@@ -21,230 +26,161 @@ export default function PrivacyPolicyPage() {
   return (
     <div className="min-h-screen bg-primary py-12 px-4">
       <div className="container mx-auto">
-        <div className="max-w-4xl mx-auto">
-          {/* Hero Section */}
-          <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Privacy Policy</h1>
-            <p className="text-lg text-gray-400">Last Updated: January 3, 2026</p>
+        <div className="mx-auto max-w-4xl">
+          <div className="mb-12 text-center">
+            <h1 className="mb-4 text-4xl font-bold text-white md:text-5xl">
+              Win804 Game Privacy Policy
+            </h1>
+            <p className="text-lg text-gray-400">Last updated: 25 December 2026</p>
           </div>
-          
-          <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12">
-            <div className="prose prose-lg max-w-none">
-              
-              <div className="bg-[#124F30] border-l-4 border-accent rounded-r-lg p-6 mb-8">
-                <h2 className="text-2xl font-bold mb-4 text-white">Introduction</h2>
-                <p className="text-gray-300 mb-4">
-                  <Link href="/" className="text-accent hover:underline font-semibold">Win804 Game</Link> ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and website at <a href="https://win804-game.com.pk" className="text-accent hover:underline" target="_blank" rel="noopener noreferrer">win804-game.com.pk</a> (collectively, the "Service").
+
+          <div className="rounded-2xl bg-secondary p-8 shadow-xl md:p-12">
+            <div className="mb-8 rounded-r-lg border-l-4 border-accent bg-[#124F30] p-6">
+              <h2 className="mb-4 text-2xl font-bold text-white">
+                What this policy covers
+              </h2>
+              <p className="mb-4 text-gray-300">
+                This policy applies to{" "}
+                <Link href="/" className="font-semibold text-accent hover:underline">
+                  win804-game.com.pk
+                </Link>
+                , an informational guide about Win804 Game for readers in
+                Pakistan. It explains what the website itself may receive when
+                you browse, contact us, or follow a download button.
               </p>
-                <p className="text-gray-300">
-                Please read this Privacy Policy carefully. By accessing or using our Service, you acknowledge that you have read, understood, and agree to be bound by all the terms outlined in this Privacy Policy.
+              <p className="text-gray-300">
+                The Win804 Game Android app, JazzCash, EasyPaisa and any in-app
+                wallet are separate services. Those operators publish their own
+                privacy terms. This website does not hold your game balance,
+                OTP, withdrawal password or wallet PIN.
               </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Information We Collect</h2>
-              
-              <div className="bg-[#124F30] rounded-xl p-6 mb-6">
-                <h3 className="text-2xl font-semibold mb-4 text-accent">Personal Data</h3>
-                <p className="text-gray-300 mb-4">
-                When you use our Service, we may collect personally identifiable information, such as:
-              </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>Mobile phone number (for account registration)</li>
-                  <li>Email address (optional)</li>
-                <li>Device information (model, operating system, unique device identifiers)</li>
-                  <li>IP address and location data</li>
-                  <li>JazzCash/EasyPaisa account details for transactions</li>
-                  <li>Transaction history and payment information</li>
-                  <li>Gameplay data and statistics</li>
+            </div>
+
+            <h2 className="mb-4 mt-10 text-3xl font-bold text-white">
+              Information the website may receive
+            </h2>
+            <div className="mb-6 rounded-xl bg-[#124F30] p-6">
+              <ul className="list-disc space-y-2 pl-6 text-gray-300">
+                <li>
+                  Contact details you type into the form on the{" "}
+                  <Link href="/contact-us" className="text-accent hover:underline">
+                    contact page
+                  </Link>
+                  , such as name, email, subject and message
+                </li>
+                <li>
+                  Basic technical logs created by hosting, such as IP address,
+                  browser type, requested URL and time of visit
+                </li>
+                <li>
+                  Cookie or analytics data if a measurement tool is enabled on
+                  the site
+                </li>
+                <li>
+                  The fact that you followed an outbound download link. The
+                  destination site then applies its own policy
+                </li>
               </ul>
-              </div>
-              
-              <div className="bg-[#124F30] rounded-xl p-6 mb-8">
-                <h3 className="text-2xl font-semibold mb-4 text-accent">Usage Data</h3>
-                <p className="text-gray-300 mb-4">
-                We may also collect information on how the Service is accessed and used ("Usage Data"). This Usage Data may include:
-              </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>Games played (Teen Patti, Rummy, Dragon vs Tiger, etc.) and time spent</li>
-                  <li>Deposits and withdrawals through JazzCash/EasyPaisa</li>
-                  <li>Bonus and rewards claimed</li>
-                  <li>Features accessed within the app</li>
-                  <li>Performance data and crash reports</li>
-                  <li>Referral activities</li>
+            </div>
+
+            <h2 className="mb-4 mt-10 text-3xl font-bold text-white">
+              How this guide uses that information
+            </h2>
+            <div className="mb-6 rounded-xl bg-[#124F30] p-6">
+              <ul className="list-disc space-y-2 pl-6 text-gray-300">
+                <li>To reply to a message you sent through the contact form</li>
+                <li>To keep the website available, secure and free of abuse</li>
+                <li>To understand which guides are useful, in aggregate</li>
+                <li>To meet a legal request if one is validly made</li>
               </ul>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">How We Use Your Information</h2>
-              <div className="bg-[#124F30] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                We use the collected data for various purposes:
+              <p className="mt-4 text-gray-300">
+                We do not use this website to process Win804 Game deposits,
+                withdrawals or KYC documents. Do not send wallet PINs, OTPs or
+                CNIC photos through the contact form.
               </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>To provide and maintain our Win804 Game gaming Service</li>
-                  <li>To verify your identity and prevent fraud</li>
-                  <li>To process deposits and withdrawals through JazzCash and EasyPaisa</li>
-                  <li>To notify you about changes, updates, or new features</li>
-                  <li>To allow you to participate in games and tournaments</li>
-                  <li>To provide customer support via live chat, WhatsApp, or email</li>
-                  <li>To send you daily bonus notifications and promotional offers</li>
-                  <li>To track referral rewards and commission payments</li>
-                  <li>To monitor gameplay for fair play and security</li>
-                  <li>To comply with legal obligations and regulations</li>
-                </ul>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Payment Information Security</h2>
-              <div className="bg-[#124F30] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  Your payment security is our top priority. When you use JazzCash or EasyPaisa for deposits and withdrawals:
-                </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>We use encrypted connections to protect your financial data</li>
-                  <li>Your mobile wallet PIN is never stored on our servers</li>
-                  <li>All transactions are processed through secure payment gateways</li>
-                  <li>We maintain detailed transaction logs for your security and reference</li>
-                  <li>Your account number is encrypted and stored securely</li>
-              </ul>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Disclosure of Data</h2>
-              
-              <div className="bg-[#124F30] rounded-xl p-6 mb-6">
-                <h3 className="text-2xl font-semibold mb-4 text-accent">Legal Requirements</h3>
-                <p className="text-gray-300">
-                  We may disclose your Personal Data if required to do so by law or in response to valid requests by public authorities in Pakistan (e.g., a court or a government agency).
+            </div>
+
+            <h2 className="mb-4 mt-10 text-3xl font-bold text-white">
+              Cookies, analytics and outbound links
+            </h2>
+            <div className="mb-6 rounded-xl bg-[#124F30] p-6">
+              <p className="mb-4 text-gray-300">
+                The site may use cookies or similar storage that the browser
+                needs for basic operation, plus optional analytics if a
+                measurement ID is configured. You can block cookies in the
+                browser; some convenience features may then work less smoothly.
               </p>
-              </div>
-              
-              <div className="bg-[#124F30] rounded-xl p-6 mb-8">
-                <h3 className="text-2xl font-semibold mb-4 text-accent">Third-Party Services</h3>
-                <p className="text-gray-300 mb-4">
-                  We may share limited data with:
-                </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>Payment processors (JazzCash, EasyPaisa) for transaction processing</li>
-                  <li>Analytics services to improve our app performance</li>
-                  <li>Customer support tools to assist you better</li>
-                </ul>
-                <p className="text-gray-300 mt-4">
-                  We ensure all third parties comply with strict data protection standards.
+              <p className="text-gray-300">
+                Download buttons can open a third-party URL. Review that
+                destination before installing an APK, and compare it with the
+                checks in{" "}
+                <Link
+                  href="/blog/win804-game-fake-links-cloned-apks"
+                  className="text-accent hover:underline"
+                >
+                  fake Win804 Game links and cloned APKs
+                </Link>
+                .
               </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Data Security</h2>
-              <div className="bg-[#124F30] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  The security of your data is important to us. We implement various security measures including:
-                </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>SSL/TLS encryption for data transmission</li>
-                  <li>Secure servers with firewall protection</li>
-                  <li>Regular security audits and updates</li>
-                  <li>Access controls and authentication systems</li>
-                  <li>Data backup and recovery procedures</li>
-                </ul>
-                <p className="text-gray-300 mt-4">
-                  However, no method of transmission over the Internet or electronic storage is 100% secure. While we strive to protect your Personal Data, we cannot guarantee absolute security.
+            </div>
+
+            <h2 className="mb-4 mt-10 text-3xl font-bold text-white">
+              Sharing and retention
+            </h2>
+            <div className="mb-6 rounded-xl bg-[#124F30] p-6">
+              <p className="text-gray-300">
+                Hosting, email and analytics providers may process technical
+                data needed to run the website. We do not sell contact-form
+                messages. We keep a message only as long as needed to answer it
+                and to protect the site from repeated abuse.
               </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Your Data Protection Rights</h2>
-              <div className="bg-[#124F30] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  You have the following rights regarding your personal data:
+            </div>
+
+            <h2 className="mb-4 mt-10 text-3xl font-bold text-white">
+              Your choices
+            </h2>
+            <div className="mb-6 rounded-xl bg-[#124F30] p-6">
+              <p className="text-gray-300">
+                You can ask what contact-form details we still hold, request a
+                correction, or ask us to delete a message you sent. Email{" "}
+                <a
+                  href="mailto:support@win804-game.com.pk"
+                  className="text-accent hover:underline"
+                >
+                  support@win804-game.com.pk
+                </a>{" "}
+                or use the contact page. Account deletion inside the Win804 Game
+                app must be requested through that app’s own support channel.
               </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li><strong className="text-white">Right to Access:</strong> Request a copy of your personal data</li>
-                  <li><strong className="text-white">Right to Rectification:</strong> Correct inaccurate or incomplete information</li>
-                  <li><strong className="text-white">Right to Erasure:</strong> Request deletion of your account and data</li>
-                  <li><strong className="text-white">Right to Object:</strong> Object to certain data processing activities</li>
-                  <li><strong className="text-white">Right to Data Portability:</strong> Receive your data in a structured format</li>
-                  <li><strong className="text-white">Right to Withdraw Consent:</strong> Withdraw consent for data processing at any time</li>
-              </ul>
-                <p className="text-gray-300 mt-4">
-                  To exercise any of these rights, please contact us at <a href="mailto:support@win804-game.com.pk" className="text-accent hover:underline">support@win804-game.com.pk</a>
+            </div>
+
+            <h2 className="mb-4 mt-10 text-3xl font-bold text-white">
+              Age limit
+            </h2>
+            <div className="mb-6 rounded-xl border-l-4 border-red-500 bg-red-900/20 p-6">
+              <p className="text-gray-300">
+                This guide and the real-money features it describes are for
+                adults 18+. We do not knowingly collect personal information
+                from children through this website.
               </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Age Restriction</h2>
-              <div className="bg-red-900/20 border-l-4 border-red-500 rounded-r-lg p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  <strong className="text-white">Important:</strong> Win804 Game is intended only for users who are 18 years of age or older. We do not knowingly collect personally identifiable information from anyone under 18 years of age.
-                </p>
-                <p className="text-gray-300">
-                  If you are a parent or guardian and you are aware that your child has provided us with Personal Data, please contact us immediately. If we become aware that we have collected Personal Data from users under 18 without verification of parental consent, we will take steps to remove that information from our servers.
+            </div>
+
+            <h2 className="mb-4 mt-10 text-3xl font-bold text-white">
+              Changes
+            </h2>
+            <div className="mb-6 rounded-xl bg-[#124F30] p-6">
+              <p className="text-gray-300">
+                If this policy changes, we will update the date at the top of
+                the page. Related legal notes also appear on the{" "}
+                <Link href="/disclaimer" className="text-accent hover:underline">
+                  Win804 Game disclaimer
+                </Link>
+                .
               </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Cookies and Tracking</h2>
-              <div className="bg-[#124F30] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  We use cookies and similar tracking technologies to track activity on our Service and hold certain information. Cookies are files with small amounts of data which may include an anonymous unique identifier.
-                </p>
-                <p className="text-gray-300">
-                  You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some features of our Service.
-                </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Changes to This Privacy Policy</h2>
-              <div className="bg-[#124F30] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  We may update our Privacy Policy from time to time to reflect changes in our practices or for legal, regulatory, or operational reasons. We will notify you of any material changes by:
-                </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>Posting the new Privacy Policy on this page</li>
-                  <li>Updating the "Last Updated" date at the top</li>
-                  <li>Sending an in-app notification for significant changes</li>
-                </ul>
-                <p className="text-gray-300 mt-4">
-                You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
-              </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Contact Us</h2>
-              <div className="bg-accent/10 border-l-4 border-accent rounded-r-lg p-6 mb-4">
-                <p className="text-gray-300 mb-4">
-                  If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
-              </p>
-                <ul className="space-y-3 text-gray-300">
-                  <li className="flex items-center">
-                    <svg className="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
-                      <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
-                    </svg>
-                    <strong className="text-white mr-2">Email:</strong>
-                    <a href="mailto:support@win804-game.com.pk" className="text-accent hover:underline">support@win804-game.com.pk</a>
-                  </li>
-                  <li className="flex items-center">
-                    <svg className="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
-                      <path fillRule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clipRule="evenodd"/>
-                    </svg>
-                    <strong className="text-white mr-2">Website:</strong>
-                    <a href="https://win804-game.com.pk" className="text-accent hover:underline" target="_blank" rel="noopener noreferrer">win804-game.com.pk</a>
-                  </li>
-                  <li className="flex items-center">
-                    <svg className="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M2 5a2 2 0 012-2h7a2 2 0 012 2v4a2 2 0 01-2 2H9l-3 3v-3H4a2 2 0 01-2-2V5z"/>
-                      <path d="M15 7v2a4 4 0 01-4 4H9.828l-1.766 1.767c.28.149.599.233.938.233h2l3 3v-3h2a2 2 0 002-2V9a2 2 0 00-2-2h-1z"/>
-                    </svg>
-                    <strong className="text-white mr-2">Support:</strong>
-                    <Link href="/contact-us" className="text-accent hover:underline">Visit Contact Us page</Link>
-                  </li>
-              </ul>
-              </div>
-              
-              <div className="bg-[#124F30] rounded-xl p-6 mt-8 text-center">
-                <p className="text-gray-400 text-sm mb-4">
-                  By using Win804 Game, you consent to this Privacy Policy and agree to its terms.
-                </p>
-                <p className="text-gray-400 text-sm">
-                  © 2026 Win804 Game. All rights reserved.
-                </p>
-              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
   );
-} 
+}

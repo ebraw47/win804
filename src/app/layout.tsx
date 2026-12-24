@@ -89,9 +89,6 @@ export const metadata: Metadata = {
   verification: {
     google: "8a7c21f6e90a89ef",
   },
-  alternates: {
-    canonical: "https://win804-game.com.pk",
-  },
   openGraph: {
     title: "Win804 Game Pakistan APK Download – Play & Win Real Cash 2026",
     description: "Download Win804 Game APK for Pakistan. JazzCash & EasyPaisa deposits, lucky-wheel bonuses, and real cash withdrawals. Join 800K+ players!",

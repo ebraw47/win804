@@ -3,6 +3,7 @@ import Link from "next/link";
 import Script from "next/script";
 import type { Metadata } from "next";
 import PhoneScreenshot from "@/components/PhoneScreenshot";
+import { BLOG_POSTS } from "@/content/blog-posts";
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 import {
   APK_DETAILS,
@@ -131,6 +132,9 @@ export const metadata: Metadata = {
       "https://win804-game.com.pk/win804-game.webp",
       "https://win804-game.com.pk/win804-game.webp",
     ],
+  },
+  alternates: {
+    canonical: "https://win804-game.com.pk",
   },
 };
 
@@ -338,6 +342,9 @@ export default function Home() {
                 <span className="win804-wordmark__win">WIN</span>
                 <span className="win804-wordmark__804">804</span>
                 <span className="win804-wordmark__game">Game</span>
+              </span>
+              <span className="win804-landing__h1-intent">
+                APK Download Pakistan 2026
               </span>
             </h1>
 
@@ -656,6 +663,16 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <p className="text-gray-300 mt-8">
+            New to these tables? Read the{" "}
+            <Link
+              href="/blog/win804-game-teen-patti-dragon-tiger-aviator-ludo-beginner-guide"
+              className="text-accent hover:underline"
+            >
+              Win804 Game beginner rules for Teen Patti, Dragon vs Tiger, Aviator and Ludo
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
@@ -724,7 +741,28 @@ export default function Home() {
               href="/download-win804-game"
               className="text-accent hover:underline"
             >
-              dedicated download page
+              Win804 Game APK download page
+            </Link>
+            , then follow the{" "}
+            <Link
+              href="/win804-game-register"
+              className="text-accent hover:underline"
+            >
+              registration guide
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/win804-game-login"
+              className="text-accent hover:underline"
+            >
+              login guide
+            </Link>
+            . Watch for clones in{" "}
+            <Link
+              href="/blog/win804-game-fake-links-cloned-apks"
+              className="text-accent hover:underline"
+            >
+              fake Win804 Game links and APKs
             </Link>
             .
           </p>
@@ -818,7 +856,21 @@ export default function Home() {
             </div>
           </div>
           <p className="text-gray-300 mt-6">
-            For a deeper account walkthrough, read the{" "}
+            Use the dedicated{" "}
+            <Link
+              href="/win804-game-register"
+              className="text-accent hover:underline"
+            >
+              Win804 Game register page
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/win804-game-login"
+              className="text-accent hover:underline"
+            >
+              Win804 Game login page
+            </Link>
+            , or read the longer{" "}
             <Link
               href="/blog/win804-game-registration-login-guide"
               className="text-accent hover:underline"
@@ -869,6 +921,13 @@ export default function Home() {
                 >
                   deposit money guide
                 </Link>
+                {" "}and the{" "}
+                <Link
+                  href="/blog/win804-game-jazzcash-easypaisa-guide"
+                  className="text-accent hover:underline"
+                >
+                  JazzCash and EasyPaisa wallet guide
+                </Link>
                 .
               </p>
             </div>
@@ -898,6 +957,13 @@ export default function Home() {
                   className="text-accent hover:underline"
                 >
                   withdrawal guide
+                </Link>
+                . If a cash-out stays pending, use{" "}
+                <Link
+                  href="/blog/win804-game-why-withdrawals-fail-delayed"
+                  className="text-accent hover:underline"
+                >
+                  why Win804 Game withdrawals fail or get delayed
                 </Link>
                 .
               </p>
@@ -993,6 +1059,21 @@ export default function Home() {
             >
               Is Win804 Game safe in Pakistan?
             </Link>
+            ,{" "}
+            <Link
+              href="/blog/win804-game-real-or-fake-payout-proof"
+              className="text-accent hover:underline"
+            >
+              real or fake payout checks
+            </Link>
+            , and{" "}
+            <Link
+              href="/blog/win804-game-legal-status-responsible-play-pakistan"
+              className="text-accent hover:underline"
+            >
+              legal status and responsible play in Pakistan
+            </Link>
+            .
           </p>
         </div>
       </section>
@@ -1053,6 +1134,72 @@ export default function Home() {
             usually skip.
           </p>
           <PhoneFrameGallery items={SUPPORT_SCREENSHOTS} />
+        </div>
+      </section>
+
+      <section id="guides" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="win804-panel rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4 text-accent">
+            Win804 Game Guides for Pakistan
+          </h2>
+          <p className="text-gray-300 leading-relaxed mb-8">
+            Each guide below answers one search intent. Use the how-to pages for
+            download, register, login, deposit and withdraw, then open a blog
+            article when you need troubleshooting, safety or game-rule detail.
+          </p>
+          <div className="grid gap-4 md:grid-cols-2">
+            {[
+              {
+                href: "/download-win804-game",
+                title: "Download Win804 Game APK",
+                body: "Official Android file, install steps, version checks and clone warnings.",
+              },
+              {
+                href: "/win804-game-register",
+                title: "Register a Win804 Game account",
+                body: "Pakistani mobile signup, referral code timing, OTP and first security checks.",
+              },
+              {
+                href: "/win804-game-login",
+                title: "Win804 Game login",
+                body: "Return to the same account, recover access, and avoid shared-device risks.",
+              },
+              {
+                href: "/deposit-money-in-win804-game",
+                title: "Deposit money in Win804 Game",
+                body: "JazzCash, EasyPaisa and backup funding steps with credit troubleshooting.",
+              },
+              {
+                href: "/withdraw-money-from-win804-game",
+                title: "Withdraw money from Win804 Game",
+                body: "Receiving-account binding, limits, passwords and first cash-out checks.",
+              },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="rounded-xl border border-emerald-800/50 bg-[#124F30] p-5 hover:border-accent"
+              >
+                <h3 className="mb-2 text-lg font-bold text-white">{item.title}</h3>
+                <p className="text-sm leading-6 text-gray-300">{item.body}</p>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {BLOG_POSTS.map((post) => (
+              <Link
+                key={post.slug}
+                href={`/blog/${post.slug}`}
+                className="rounded-xl border border-emerald-800/50 bg-[#0B3D24] p-5 hover:border-accent"
+              >
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
+                  {post.category}
+                </p>
+                <h3 className="mb-2 text-lg font-bold text-white">{post.title}</h3>
+                <p className="text-sm leading-6 text-gray-300">{post.summary}</p>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { SITE_URL } from "@/lib/sitemapData";
 
 export function GET() {
-  const lastModified = "2026-12-04";
+  const lastModified = "2026-12-25";
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>

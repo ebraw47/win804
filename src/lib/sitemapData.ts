@@ -1,7 +1,7 @@
 import { BLOG_POSTS } from "@/content/blog-posts";
 
 export const SITE_URL = "https://win804-game.com.pk";
-const LAST_MODIFIED = "2026-12-04";
+const LAST_MODIFIED = "2026-12-25";
 
 export type SitemapImage = {
   path: string;
@@ -80,6 +80,32 @@ const corePages: SitemapPage[] = [
     ],
   },
   {
+    path: "/win804-game-register",
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "weekly",
+    priority: 0.9,
+    images: [
+      {
+        path: "/win804-game-register.webp",
+        title: "Register a Win804 Game account",
+        caption: "Win804 Game registration screen for Pakistani mobile numbers",
+      },
+    ],
+  },
+  {
+    path: "/win804-game-login",
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "weekly",
+    priority: 0.9,
+    images: [
+      {
+        path: "/win804-game-login.webp",
+        title: "Log in to Win804 Game",
+        caption: "Win804 Game login screen with mobile number and password fields",
+      },
+    ],
+  },
+  {
     path: "/deposit-money-in-win804-game",
     lastModified: LAST_MODIFIED,
     changeFrequency: "weekly",
@@ -154,6 +180,12 @@ const corePages: SitemapPage[] = [
     lastModified: LAST_MODIFIED,
     changeFrequency: "yearly",
     priority: 0.5,
+  },
+  {
+    path: "/sitemap",
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "weekly",
+    priority: 0.4,
   },
 ];
 
